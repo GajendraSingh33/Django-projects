@@ -1,0 +1,126 @@
+/* Main Design System for IceyDelights */
+
+:root {
+  --brand-pink: #d63384;
+  --brand-pink-light: #ffe6ec;
+  --brand-cream: #fff5d9;
+  --brand-brown: #4b2c20;
+  --brand-brown-light: #6b3b2a;
+  --text-dark: #222;
+  --bg-gradient: linear-gradient(135deg, var(--brand-pink-light), var(--brand-cream));
+}
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  color: var(--text-dark);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--brand-brown);
+  font-weight: 700;
+}
+
+/* Navbar overrides */
+.navbar-dark.bg-dark {
+  background-color: var(--brand-brown) !important;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: var(--brand-pink-light) !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--brand-pink);
+  border-color: var(--brand-pink);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-brown);
+  border-color: var(--brand-brown);
+}
+
+.btn-outline-success {
+    color: var(--brand-pink-light);
+    border-color: var(--brand-pink-light);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--brand-pink);
+    border-color: var(--brand-pink);
+    color: white;
+}
+
+
+/* Cards */
+.card-icey {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: white;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card-icey:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Hero Section Generic */
+.page-hero {
+  background: var(--bg-gradient);
+  padding: 80px 0;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.page-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.page-hero p {
+  color: var(--brand-brown-light);
+  font-size: 1.2rem;
+}
+
+
+/* Index specific utilities from previous inline styles */
+.ice-cream-box {
+    transition: transform 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+}
+  
+.ice-cream-box:hover {
+    transform: scale(1.05);
+}
+
+.ice-cream-box img {
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+}
+
+.ice-cream-box:hover img {
+transform: scale(1.1);
+}
+
+.section-title {
+    color: var(--brand-brown);
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--brand-pink);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}

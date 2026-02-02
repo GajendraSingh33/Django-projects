@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %} Specials | {% endblock title %}
+
+{% block body %}
+
+<section class="page-hero">
+    <div class="container">
+        <h1 class="fw-bold">IceyDelights Specials</h1>
+        <p class="lead mt-3">Exclusive creations for the true connoisseur.</p>
+    </div>
+</section>
+
+<div class="container py-5">
+    <div class="row g-4">
+
+        <div class="col-md-12 text-center mb-5">
+            <h3>Signature Sundaes</h3>
+            <p class="text-muted">Combinations that will blow your mind.</p>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-icey h-100">
+                <img src="{% static 'img/9.webp' %}" class="card-img-top" style="height: 200px; object-fit: cover;"
+                    alt="Special 1">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Royal Falooda</h5>
+                    <p class="card-text">A majestic mix of vermicelli, basil seeds, rose syrup, and a scoop of royal
+                        kulfi.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-icey h-100">
+                <img src="{% static 'img/10.webp' %}" class="card-img-top" style="height: 200px; object-fit: cover;"
+                    alt="Special 2">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Chocolate Overload</h5>
+                    <p class="card-text">Three scoops of dark chocolate, brownie bits, hot fudge sauce, and choco chips.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card card-icey h-100">
+                <img src="{% static 'img/8.avif' %}" class="card-img-top" style="height: 200px; object-fit: cover;"
+                    alt="Special 3">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold">Fruit Salad Sundae</h5>
+                    <p class="card-text">Fresh seasonal fruits topped with vanilla ice cream, jelly, and strawberry
+                        syrup.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center mt-5">
+        <a href="/contact" class="btn btn-primary px-5 py-3">Book for Events</a>
+    </div>
+
+</div>
+
+{% endblock body %}

@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %} Kulfi | {% endblock title %}
+
+{% block body %}
+
+<section class="page-hero">
+    <div class="container">
+        <h1 class="fw-bold">Traditional Kulfi</h1>
+        <p class="lead mt-3">Authentic taste of India in every bite.</p>
+    </div>
+</section>
+
+<div class="container py-5">
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <img src="{% static 'img/10.webp' %}" class="img-fluid rounded shadow" alt="Kulfi Platter">
+        </div>
+        <div class="col-md-6 mb-4 align-self-center">
+            <h3 class="mb-3">Rich & Creamy</h3>
+            <p>Our Kulfi is made by slow-cooking pure milk for hours, blending it with premium nuts, saffron, and
+                cardamom. It's denser and creamier than regular ice cream.</p>
+            <ul class="list-group list-group-flush mt-4">
+                <li class="list-group-item bg-transparent"><i class="bi bi-star-fill text-warning me-2"></i> Malai Kulfi
+                </li>
+                <li class="list-group-item bg-transparent"><i class="bi bi-star-fill text-warning me-2"></i> Pista Kulfi
+                </li>
+                <li class="list-group-item bg-transparent"><i class="bi bi-star-fill text-warning me-2"></i> Kesar Badam
+                    Kulfi</li>
+                <li class="list-group-item bg-transparent"><i class="bi bi-star-fill text-warning me-2"></i> Rose Kulfi
+                </li>
+            </ul>
+            <a href="/contact" class="btn btn-primary mt-4">Order Now</a>
+        </div>
+    </div>
+</div>
+
+{% endblock body %}

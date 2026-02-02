@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %} Home | {% endblock title %}
+
+{% block body %}
+
+
+
+<div class="container-fluid px-0 my-0">
+  <div id="carouselExampleCaptions" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="/static/img/3.avif" class="d-block w-100" style="height:450px; object-fit:cover;">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>world's best ice cream's</h5>
+          <p>we serve love with ice creams.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="/static/img/4.avif" class="d-block w-100" style="height:450px; object-fit:cover;">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>IceyDelights inaugurated by Hon'ble CM of Gujarat</h5>
+          <p>We are proud to announce that our IceyDelights has been inaugurated by Hon'ble CM of Gujarat.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="/static/img/8.avif" class="d-block w-100" style="height:450px; object-fit:cover;">
+        <div class="carousel-caption d-none d-md-block">
+          <h5>best ice cream in ahmedabad</h5>
+          <p>We are proud to announce that our IceyDelights has been awarded as the best ice cream in ahmedabad.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <div class="row height-auto mx-4 my-4">
+    <div class="text-center my-4">
+      <h1 class="section-title">Our Ice Cream Flavors</h1>
+    </div>
+    <article class="col-sm-6 col-md-4 mb-4 px-3">
+      <a class="d-block link-offset-1 ice-cream-box"
+        href="https://www.cookwithmanali.com/homemade-choco-bar-ice-cream/">
+        <img class="img-thumbnail mb-3 w-100 p-2"
+          style="height: 250px; object-fit: cover; aspect-ratio: 1/1; overflow: hidden;"
+          src="{% static 'img/1.avif/' %}" alt="Ice Cream 1" loading="lazy">
+        <h3 class="h5 mb-1">Chocolate Delight</h3>
+      </a>
+      <p class="text-body-secondary">
+        Delicious and creamy ice cream to refresh your day.
+      </p>
+    </article>
+
+    <article class="col-sm-6 col-md-4 mb-4 px-3">
+      <a class="d-block link-offset-1 ice-cream-box" href="https://www.coldlove.in/products/vanillaaah?srsltid=AfmBOooyrE3of8AtmdbW0znROyEAxCE-o_SkPhtGnhlWi9SziaMyKVu9">
+        <img class="img-thumbnail mb-3 w-100 p-2"
+          style="height: 250px; object-fit: cover; aspect-ratio: 1/1; overflow: hidden;" src="{% static 'img/2.avif' %}"
+          alt="Ice Cream 2" loading="lazy">
+        <h3 class="h5 mb-1">Vanilla Dream</h3>
+      </a>
+      <p class="text-body-secondary">
+        A perfect blend of flavor and freshness.
+      </p>
+    </article>
+
+    <article class="col-sm-6 col-md-4 mb-4 px-3">
+      <a class="d-block link-offset-1 ice-cream-box" href="https://cooklist.com/recipes/article/16-most-delicious-strawberry-ice-cream-recipes-for-a-sweet-summer">
+        <img class="img-thumbnail mb-3 w-100 p-2"
+          style="height: 250px; object-fit: cover; aspect-ratio: 1/1; overflow: hidden;" src="{% static 'img/3.avif' %}"
+          alt="Ice Cream 3" loading="lazy">
+        <h3 class="h5 mb-1">Strawberry Bliss</h3>
+      </a>
+      <p class="text-body-secondary">
+        Rich taste crafted for true ice cream lovers.
+      </p>
+    </article>
+
+    <article class="col-sm-6 col-md-4 mb-4 px-3">
+      <a class="d-block link-offset-1 ice-cream-box" href="https://www.chewoutloud.com/mint-chocolate-chip-ice-cream/">
+        <img class="img-thumbnail mb-3 w-100 p-2"
+          style="height: 250px; object-fit: cover; aspect-ratio: 1/1; overflow: hidden;" src="{% static 'img/7.avif' %}"
+          alt="Ice Cream 4" loading="lazy">
+        <h3 class="h5 mb-1">Mint Chocolate Chip</h3>
+      </a>
+      <p class="text-body-secondary">
+        Cool, smooth, and irresistibly tasty.
+      </p>
+    </article>
+
+    <article class="col-sm-6 col-md-4 mb-4 px-3">
+      <a class="d-block link-offset-1 ice-cream-box" href="https://mytuckbox.com/2023/05/05/salted-caramel-swirl-ice-cream/">
+        <img class="img-thumbnail mb-3 w-100 p-2"
+          style="height: 250px; object-fit: cover; aspect-ratio: 1/1; overflow: hidden;"
+          src="{% static 'img/10.webp' %}" alt="Ice Cream 5" loading="lazy">
+        <h3 class="h5 mb-1">Caramel Swirl</h3>
+      </a>
+      <p class="text-body-secondary">
+        Indulge in sweet moments of pure bliss.
+      </p>
+    </article>
+
+    <article class="col-sm-6 col-md-4 mb-4 px-3">
+      <a class="d-block link-offset-1 ice-cream-box" href="https://www.loveandoliveoil.com/2016/09/caramel-cookie-crunch-ice-cream.html">
+        <img class="img-thumbnail mb-3 w-100 p-2"
+          style="height: 250px; object-fit: cover; aspect-ratio: 1/1; overflow: hidden;" src="{% static 'img/9.webp' %}"
+          alt="Ice Cream 6" loading="lazy">
+        <h3 class="h5 mb-1">Cookie Crunch</h3>
+      </a>
+      <p class="text-body-secondary">
+        A delightful treat for every occasion.
+      </p>
+    </article>
+
+  </div>
+
+
+  {% endblock body %}

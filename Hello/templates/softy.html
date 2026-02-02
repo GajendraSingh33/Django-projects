@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %} Softy | {% endblock title %}
+
+{% block body %}
+
+<section class="page-hero">
+    <div class="container">
+        <h1 class="fw-bold">Creamy Softy</h1>
+        <p class="lead mt-3">Soft, smooth, and served in a crispy cone.</p>
+    </div>
+</section>
+
+<div class="container py-5">
+    <div class="row">
+        <div class="col-md-6 mb-4 order-md-2">
+            <img src="{% static 'img/2.avif' %}" class="img-fluid rounded shadow" alt="Softy Cone">
+        </div>
+        <div class="col-md-6 mb-4 align-self-center order-md-1">
+            <h3 class="mb-3">Swirls of Joy</h3>
+            <p>Enjoy the classic taste of our soft-serve ice cream. Light, airy, and perfect for a quick treat on a
+                sunny day.</p>
+
+            <div class="row mt-4 text-center">
+                <div class="col-6 mb-3">
+                    <div class="p-3 border rounded">
+                        <h5 class="fw-bold text-danger">Vanilla</h5>
+                        <p class="small text-muted mb-0">Classic & Pure</p>
+                    </div>
+                </div>
+                <div class="col-6 mb-3">
+                    <div class="p-3 border rounded">
+                        <h5 class="fw-bold text-dark">Chocolate</h5>
+                        <p class="small text-muted mb-0">Rich & Cocoa</p>
+                    </div>
+                </div>
+                <div class="col-6 mb-3">
+                    <div class="p-3 border rounded">
+                        <h5 class="fw-bold text-primary">Blueberry</h5>
+                        <p class="small text-muted mb-0">Fruity Burst</p>
+                    </div>
+                </div>
+                <div class="col-6 mb-3">
+                    <div class="p-3 border rounded">
+                        <h5 class="fw-bold text-success">Pista</h5>
+                        <p class="small text-muted mb-0">Nutty Delight</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="/contact" class="btn btn-primary mt-2">Visit Us</a>
+        </div>
+    </div>
+</div>
+
+{% endblock body %}

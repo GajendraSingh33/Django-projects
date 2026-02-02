@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %} Services | {% endblock title %}
+
+{% block body %}
+
+<section class="page-hero">
+    <div class="container">
+        <h1 class="fw-bold">Our Services</h1>
+        <p class="lead mt-3">Explore our world of frozen delights.</p>
+    </div>
+</section>
+
+<div class="container py-5">
+    <div class="row">
+
+        <!-- Kulfi -->
+        <div class="col-md-4 mb-4">
+            <div class="card card-icey h-100">
+                <img src="{% static 'img/5.avif' %}" class="card-img-top" style="height: 250px; object-fit: cover;"
+                    alt="Kulfi">
+                <div class="card-body text-center">
+                    <h3 class="h4 card-title fw-bold">Traditional Kulfi</h3>
+                    <p class="card-text text-muted">Rich, creamy, and authentic Indian flavors.</p>
+                    <a href="/services/kulfi" class="btn btn-primary mt-3">View Menu</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Softy -->
+        <div class="col-md-4 mb-4">
+            <div class="card card-icey h-100">
+                <img src="{% static 'img/6.webp' %}" class="card-img-top" style="height: 250px; object-fit: cover;"
+                    alt="Softy">
+                <div class="card-body text-center">
+                    <h3 class="h4 card-title fw-bold">Creamy Softy</h3>
+                    <p class="card-text text-muted">Swirls of happiness in a crunchy cone.</p>
+                    <a href="/services/softy" class="btn btn-primary mt-3">View Flavors</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Specials -->
+        <div class="col-md-4 mb-4">
+            <div class="card card-icey h-100">
+                <img src="{% static 'img/8.avif' %}" class="card-img-top" style="height: 250px; object-fit: cover;"
+                    alt="Specials">
+                <div class="card-body text-center">
+                    <h3 class="h4 card-title fw-bold">IceyDelights Specials</h3>
+                    <p class="card-text text-muted">Signature creations you won't find anywhere else.</p>
+                    <a href="/services/specials" class="btn btn-primary mt-3">Explore Specials</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock body %}

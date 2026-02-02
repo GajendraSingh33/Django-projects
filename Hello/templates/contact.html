@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %} contact | {% endblock title %}
+
+{% block body %}
+
+<div class="page-hero">
+  <h1 class="fw-bold">Contact Us</h1>
+  <p>We'd love to hear from you!</p>
+</div>
+
+<div class="container my-5">
+  <div class="row align-items-start">
+
+    <!-- FORM CONTAINER -->
+    <div class="col-md-7">
+      <p class="mb-1">
+      <h6>Please don't hesitate to get in touch. I would love to hear from you!</h6>
+      </p>
+
+      <form method="post" action="/contact">
+        {% csrf_token %}
+        <!-- NAME -->
+        <label class="form-label fw-bold">NAME *</label>
+        <input type="text" class="form-control mb-3" placeholder="Enter Your Name" name="name" required>
+
+        {% comment %} datetime {% endcomment %}
+        <label class="form-label fw-bold">DATE *</label>
+        <input type="date" class="form-control mb-4" name="date" required>
+
+        <!-- EMAIL -->
+        <label class="form-label fw-bold">EMAIL *</label>
+        <input type="email" class="form-control mb-3" placeholder="Enter Your Email" name="email" required>
+
+        <!-- CONTACT NUMBER -->
+        <label class="form-label fw-bold">CONTACT NUMBER *</label>
+        <input type="tel" class="form-control mb-4" placeholder="Enter Your Mobile Number" name="contact" required>
+
+        <!-- MESSAGE -->
+        <label class="form-label fw-bold">COMMENT OR MESSAGE</label>
+        <textarea class="form-control mb-4" placeholder="Please tell us your quary!!" name="message"
+          rows="5"></textarea>
+
+        <!-- SUBMIT -->
+        <button type="submit" class="btn btn-primary px-4">
+          SUBMIT
+        </button>
+      </form>
+    </div>
+
+    <!-- IMAGE CONTAINER -->
+    <div class="col-md-5 text-center">
+      <img src="{% static 'img/11.avif' %}" class="img-fluid rounded" alt="Contact Image">
+    </div>
+
+  </div>
+</div>
+
+{% endblock body %}

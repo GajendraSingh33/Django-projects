@@ -1,0 +1,64 @@
+/* Ice Cream Footer */
+.ice-footer {
+  background: linear-gradient(135deg, #ffe6ec, #fff5d9);
+  color: #4b2c20;
+  font-family: 'Poppins', sans-serif;
+}
+
+.brand-name {
+  font-weight: 700;
+  color: #d63384;
+}
+
+.brand-text {
+  font-size: 14px;
+  color: #6b3b2a;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #b02a37;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a,
+.social-links a {
+  color: #6b3b2a;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover,
+.social-links a:hover {
+  color: #d63384;
+  text-decoration: underline;
+}
+
+.footer-divider {
+  border-top: 1px dashed #e4a6b5;
+}
+
+.footer-bottom {
+  font-size: 13px;
+  color: #7a4a3a;
+}
+.social-icons a {
+  font-size: 22px;
+  margin-right: 15px;
+  color: #6b3b2a;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.social-icons a:hover {
+  color: #d63384;
+  transform: scale(1.2);
+}
+.social-icons a {
+  background: #fff;
+  padding: 8px;
+  border-radius: 50%;
+}
